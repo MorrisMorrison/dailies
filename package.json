@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "monocart-coverage-reports": "3.3.1",
-    "playwright": "1.65.2"
+    "playwright": "1.66.0"
   },
   "license": "MIT"
 }
