@@ -11,7 +11,7 @@
     "release": "node scripts/release.js"
   },
   "devDependencies": {
-    "monocart-coverage-reports": "3.3.2",
+    "monocart-coverage-reports": "3.3.3",
     "playwright": "1.66.1"
   },
   "license": "MIT"
